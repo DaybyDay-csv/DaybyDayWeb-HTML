@@ -2,7 +2,7 @@
 title: "Bid Cap vs Cost Cap en Meta Ads: cuándo usar cada uno"
 h1: "Estrategias de puja en Meta Ads 2026: cuál elegir según tu objetivo"
 slug: estrategias-puja-meta-ads
-meta_desc: "Te contamos cuándo conviene bid cap y cuándo cost cap en Meta Ads, con datos de cuentas D2C reales y los errores de puja que más presupuesto queman."
+meta_desc: "Cuándo fijar bid cap y cuándo cost cap en Meta Ads, con datos de cuentas D2C reales y los errores de puja que más presupuesto queman. Evítalos."
 canonical: "https://www.daybydayconsulting.com/blog/estrategias-puja-meta-ads"
 category: "Meta Ads"
 article_date: "2026-03-10"
