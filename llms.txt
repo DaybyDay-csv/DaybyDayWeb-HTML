@@ -287,3 +287,6 @@ No hablamos a: empresas medianas con CMO en plantilla, startups Series A+ con pa
 <!-- auto:vender-joyeria-por-instagram -->
 - [Vender joyería por Instagram: la web que te falta](https://www.daybydayconsulting.com/blog/vender-joyeria-por-instagram.html) — Vender joyería por Instagram funciona hasta que los DM se saturan: cada venta depende de tu tiempo, no hay tracking ni ads posibles. La operativa que falta es una web que convierta (fichas que respond
 <!-- /auto -->
+<!-- auto:agencia-meta-ads-cosmetica -->
+- [Agencia Meta Ads para skincare: qué debe saber](https://www.daybydayconsulting.com/blog/agencia-meta-ads-cosmetica.html) — Agencia Meta Ads cosmética: qué debe saber la tuya para no quemar presupuesto. Los 5 filtros de selección, las trampas del nicho skincare (claims, recompra, AOV), las métricas que debes exigir (CAC bl
+<!-- /auto -->
