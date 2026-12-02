@@ -100,3 +100,25 @@ Para Instagram, prioriza tres formatos: Reels de 9 a 15 segundos con el producto
 Para Facebook, el carrusel de catálogo sigue siendo el rey en ecommerce. Añade vídeos de 20 a 30 segundos con texto grande, porque buena parte de las impresiones llegan desde el feed sin sonido. Y no descuides las imágenes estáticas: con presupuesto bajo, suelen dar CPA estables.
 
 Producción mínima viable: cuatro piezas mensuales. Un Reel de producto en uso, un UGC de cliente, un carrusel de catálogo actualizado y una estática con oferta. Con eso y el píxel bien configurado puedes gestionar campañas durante meses sin agencia.
+
+## Checklist de Lanzamiento: Tu Primera Campaña en 48 Horas
+
+Antes de tocar el gestor, prepara cuatro cosas. Primero, el píxel de Meta instalado y verificando compras. Segundo, el catálogo de productos subido a Commerce Manager. Tercero, al menos cinco creativos por plataforma. Cuarto, una cuenta publicitaria con método de pago validado.
+
+Sin el píxel funcionando, no lances nada. Meta necesita datos de conversión para optimizar. Una campaña sin píxel quema presupuesto durante semanas.
+
+El día uno, crea una campaña de ventas con objetivo de compras. Usa Advantage+ si facturas menos de 30.000 euros al mes. Deja que Meta reparta entre Facebook e Instagram. Mete los cinco creativos en el mismo conjunto. Presupuesto: 30 euros diarios como mínimo.
+
+El día dos, no toques nada. Revisa que las conversiones llegan al panel. Si el píxel registra compras, déjalo correr siete días.
+
+El día siete, analiza. Si el ROAS supera 1,5, sube el presupuesto un 20 por ciento. Si está por debajo, apaga el creativo peor y añade dos nuevos. Cambia una sola variable por semana. Si cambias tres a la vez, no sabrás qué funcionó.
+
+## Cómo Interpretar tus Primeros 14 Días de Datos
+
+Meta necesita volumen para aprender. Con menos de 50 conversiones semanales, sus decisiones son erráticas. Por eso las cifras de la primera semana casi no sirven.
+
+Lo que sí mira en los primeros 14 días: el coste por compra y la frecuencia. Un coste por compra estable indica que la campaña estabiliza. Una frecuencia por encima de 2,5 antes del día 14 significa que tu audiencia es demasiado pequeña. Amplía el público o cambia de creativo.
+
+Distingue entre métricas de diagnóstico y de decisión. El CTR y el CPC te dicen si el creativo funciona. El ROAS y el coste por compra te dicen si la campaña escala. Nunca decidas escalar por un buen CTR solo.
+
+Anota cada cambio en una hoja de cálculo. Fecha, cambio hecho y motivo. En 60 días tendrás tu propio manual de cuenta. Ese documento vale más que cualquier curso de Meta Ads.
