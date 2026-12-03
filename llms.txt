@@ -290,3 +290,6 @@ No hablamos a: empresas medianas con CMO en plantilla, startups Series A+ con pa
 <!-- auto:agencia-meta-ads-cosmetica -->
 - [Agencia Meta Ads para skincare: qué debe saber](https://www.daybydayconsulting.com/blog/agencia-meta-ads-cosmetica.html) — Agencia Meta Ads cosmética: qué debe saber la tuya para no quemar presupuesto. Los 5 filtros de selección, las trampas del nicho skincare (claims, recompra, AOV), las métricas que debes exigir (CAC bl
 <!-- /auto -->
+<!-- auto:muestras-perfume-ecommerce-sets -->
+- [Muestras de perfume ecommerce: sets que arreglan la venta](https://www.daybydayconsulting.com/blog/muestras-perfume-ecommerce-sets.html) — Los sets de muestras de perfume resuelven la objeción principal de comprar fragancias online: no poder oler antes de pagar. El framework de 4 pasos (selección de la familia olfativa, formato y precio 
+<!-- /auto -->
