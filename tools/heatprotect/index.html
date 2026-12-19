@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HeatProtect, la temperatura de tu batería en la barra del Mac | DayByDay Tools</title>
+  <meta name="description" content="Barra de menús para macOS que enseña la temperatura de la batería, su salud y su potencia, y pausa la carga cuando pasa de tu límite. Gratis y con el código abierto.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.daybydayconsulting.com/tools/heatprotect/">
+  <link rel="alternate" hreflang="es" href="https://www.daybydayconsulting.com/tools/heatprotect/">
+  <link rel="alternate" hreflang="x-default" href="https://www.daybydayconsulting.com/tools/heatprotect/">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/modern.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+
+  <style>
+/* Hallmark · v2.0.0 · redesign full · tools/heatprotect/index.html · theme: DaybyDay brand (locked BRAND-SPEC: Inter display, Source Serif humano, papel/tinta, acento #3B82F6) · genre editorial · shape: app screen (hero + parte de caja de descarga + pasos numerados + notas) · signature: el parte de caja de descarga con la versión y el .dmg · imagery: ninguna foto, papel cuadriculado y código · entry: hero stage centrado · nav: mega heredado · footer: heredado */
+/* crítica: P4 H5 E4 S5 R4 V5 · lo más flojo: E, los pasos en mayúsculas eran el único tic de plantilla; pasan a frase con el cuerpo */
+/* Hallmark · dismissed 58 · la página es el manual de instalación completo de la app: su materia es el contenido */
+    /* Logo de marca: swap light/dark según data-theme (toggles main.js) */
+    html, body { overflow-x: clip; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px;
+    }
+    a:active, button:active { opacity: 0.85; }
+    button:disabled, input:disabled, select:disabled, textarea:disabled { opacity: 0.5; cursor: not-allowed; }
+    .nav-logo { display: inline-flex; align-items: center; gap: 0.55rem; }
+    .footer-logo { display: flex; align-items: center; gap: 0.5rem; }
+    [data-theme="dark"] .logo-ink { display: none; }
+    [data-theme="light"] .logo-blue { display: none; }
+    /* Sección activa del nav: Tools */
+    .main-nav .nav-links .nav-current { color: var(--text-primary); }
+
+    .narrow { max-width: 860px; }
+
+    /* H1 serif */
+    .hero h1.h2-serif {
+      font-family: var(--font-human);
+      font-weight: 600;
+      font-size: clamp(2.2rem, 4.6vw, 3.2rem);
+      line-height: 1.12;
+      text-wrap: balance;
+      margin: 0.75rem 0 1rem;
+    }
+    .hero .subtitle { max-width: 680px; }
+
+    /* Bloques de contenido estilo libreta */
+    .step-card {
+      background: var(--bg-card);
+      border: 1px dashed color-mix(in srgb, var(--ink) 25%, transparent);
+      border-radius: 4px;
+      padding: 1.9rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .step-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+      color: var(--text-muted);
+      border-bottom: 1px solid color-mix(in srgb, var(--ink) 35%, transparent);
+      padding-bottom: 4px;
+      margin-bottom: 1.1rem;
+    }
+    .step-card h2 {
+      font-family: var(--font-human);
+      font-weight: 600;
+      font-size: 1.35rem;
+      text-wrap: balance;
+      color: var(--text-primary);
+      margin: 0 0 0.9rem;
+    }
+    .step-card ol, .step-card ul {
+      margin: 0;
+      padding-left: 1.35rem;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+    .step-card li { margin-bottom: 0.5rem; }
+    .step-card li:last-child { margin-bottom: 0; }
+    .step-card li::marker { font-family: var(--font-machine); color: var(--text-muted); }
+
+    /* Ticket de descarga sobre papel cuadriculado */
+    .download-wrap { padding: 1.5rem; border-radius: 8px; }
+    .download-caja { max-width: 560px; margin: 0 auto; text-align: left; }
+    .download-caja .btn-sketch { margin-top: 1.25rem; font-size: 1.05rem; padding: 0.85rem 1.75rem; }
+    .download-note { font-size: 0.8rem; color: color-mix(in srgb, var(--ink) 55%, transparent); margin: 0.9rem 0 0; }
+
+    /* Línea de código / terminal */
+    .code-line {
+      font-family: var(--font-machine);
+      font-variant-numeric: tabular-nums;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      background: var(--bg-secondary);
+      border: 1px dashed color-mix(in srgb, var(--ink) 25%, transparent);
+      padding: 0.85rem 1rem;
+      border-radius: 4px;
+      overflow-x: auto;
+      white-space: pre;
+      color: var(--text-primary);
+      margin: 1rem 0 0;
+    }
+
+    .closing-note { border-top: 1px solid var(--border); padding-top: 1.75rem; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="pencil-rough" x="-5%" y="-15%" width="110%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/>
+      </filter>
+      <filter id="pencil-rough-2" x="-5%" y="-15%" width="110%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="17" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+<nav class="main-nav">
+    <a href="/" class="nav-logo"><img src="/img/brand/loop-symbol.svg" class="logo-ink" width="34" height="34" alt=""><img src="/img/brand/loop-symbol-blue.svg" class="logo-blue" width="34" height="34" alt="">DaybyDay</a>
+    <div class="nav-menu">
+      <ul class="nav-links">
+        <li class="nav-dropdown">
+          <button class="nav-dropdown-btn">Lo que cubre</button>
+          <div class="nav-dropdown-content mega">
+            <div class="mega-grid" style="grid-template-columns:repeat(3,1fr);">
+              <div class="mega-section">
+                <div class="mega-section-title">Áreas</div>
+                <a href="/lo-que-cubre.html#paid-media">Paid media</a>
+                <a href="/lo-que-cubre.html#tracking">Tracking &amp; Analytics</a>
+                <a href="/lo-que-cubre.html#automation">Automation</a>
+                <a href="/lo-que-cubre.html#agentic-ai">Agentic AI</a>
+                <a href="/lo-que-cubre.html#estrategia">Estrategia</a>
+                <a href="/lo-que-cubre.html" class="highlight">Ver todo</a>
+              </div>
+              <div class="mega-section">
+                <div class="mega-section-title">Servicios</div>
+                <a href="/meta-ads.html">Meta Ads</a>
+                <a href="/google-ads.html">Google Ads</a>
+                <a href="/tiktok-ads.html">TikTok Ads</a>
+                <a href="/linkedin-ads.html">LinkedIn Ads</a>
+                <a href="/automatizacion.html">Automatización</a>
+                <a href="/analytics.html">Analytics</a>
+                <a href="/agentic-ai.html">Agentic AI</a>
+                <a href="/growth-strategy.html">Growth Strategy</a>
+                <a href="/logistics">Logistics</a>
+              </div>
+              <div class="mega-section">
+                <div class="mega-section-title">Stack</div>
+                <a href="/tech/ga4.html">GA4</a>
+                <a href="/tech/gtm.html">GTM</a>
+                <a href="/tech/gsc.html">Search Console</a>
+                <a href="/tech/capi.html">CAPI</a>
+                <a href="/tech/n8n.html">n8n</a>
+                <a href="/tech/azure.html">Azure</a>
+                <a href="/tech/shopify.html">Shopify</a>
+                <a href="/tech/dsp.html">DSP</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="/como-trabajamos.html">Cómo trabajamos</a></li>
+        <li><a href="/casos/">Casos</a></li>
+        <li><a href="/blog.html">Blog</a></li><li><a href="/tools/" class="nav-current">Tools</a></li>
+        <li><a href="/contacto.html" class="nav-cta">Pedir auditoría</a></li>
+      </ul>
+      <button class="theme-toggle-btn" aria-label="Cambiar tema" title="Cambiar tema">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-nav" class="mobile-nav">
+    <a href="/" class="mobile-nav-link">Inicio</a>
+    <a href="/lo-que-cubre.html" class="mobile-nav-link">Lo que cubre</a>
+    <a href="/como-trabajamos.html" class="mobile-nav-link">Cómo trabajamos</a>
+    <a href="/casos/" class="mobile-nav-link">Casos</a>
+    <a href="/blog.html" class="mobile-nav-link">Blog</a><a href="/tools/" class="mobile-nav-link">Tools</a>
+    <a href="/contacto.html" class="mobile-nav-link">Pedir auditoría</a>
+  </div>
+
+  <main id="main" class="page-wrapper">
+
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Inicio</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span style="color:var(--text-secondary)">HeatProtect</span>
+      </div>
+    </div>
+
+    <section class="hero hero-centered">
+      <div class="container narrow">
+        <h1 class="h2-serif">HeatProtect, la temperatura de tu batería en la barra del Mac</h1>
+        <p class="subtitle" style="margin:0 auto 2rem;">Un termómetro en la barra de menús que pausa la carga cuando la batería se calienta, con el código abierto y sin cuenta ni suscripción.</p>
+        <div class="paper-grid download-wrap">
+          <div class="parte-caja download-caja">
+            <div class="parte-caja-head">Parte de caja, HeatProtect</div>
+            <div class="parte-caja-row"><span>Versión</span><span>1.0</span></div>
+            <div class="parte-caja-row"><span>Actualizada</span><span>19 dic 2026</span></div>
+            <div class="parte-caja-row"><span>macOS</span><span>13 o superior</span></div>
+            <div class="parte-caja-row"><span>Mac</span><span>Apple Silicon e Intel</span></div>
+            <div class="parte-caja-row"><span>Licencia</span><span>MIT</span></div>
+            <a href="https://github.com/DaybyDay-csv/heatprotect" target="_blank" rel="noopener" class="btn-sketch">Abrir en GitHub</a>
+            <p class="download-note voice-machine">Código y releases en DaybyDay-csv/heatprotect</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm" style="padding-top:0;">
+      <div class="container narrow">
+
+        <div class="step-card">
+          <div class="step-tag voice-machine">Paso 1: instalar</div>
+          <p style="color:var(--text-secondary);font-size:0.95rem;margin:0 0 0.9rem;">Hace falta tener abierta una ventana de Terminal y las Command Line Tools de Apple (si no las tienes, macOS te ofrece instalarlas).</p>
+          <p class="code-line">git clone https://github.com/DaybyDay-csv/heatprotect.git
+cd heatprotect
+bash install.sh</p>
+          <p style="color:var(--text-secondary);font-size:0.95rem;margin:1rem 0 0;">El instalador compila la barra de menús en tu Carpeta de usuario, deja dos agentes de arranque y crea el archivo de ajustes. Tarda menos de un minuto. Al terminar aparece el termómetro en la barra.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-tag voice-machine">Paso 2: qué ves en el menú</div>
+          <ul>
+            <li>La temperatura de la batería refrescada cada cinco segundos. El icono pasa a llama cuando la batería llega a tu límite y a copo de nieve mientras la carga está pausada por calor.</li>
+            <li>El porcentaje, la potencia de entrada o salida y la salud de la batería (capacidad actual frente a la de diseño, con los ciclos de carga).</li>
+            <li>El límite térmico: subir o bajar de grado en grado, de cinco en cinco, o con perfiles ya hechos (enfriar, normal, suave, amplio).</li>
+            <li>Pausar la carga ahora o reanudarla, fijar el límite de carga normal (60, 70, 80, 90 o 100 %), ver los últimos eventos y copiar el estado al portapapeles.</li>
+          </ul>
+        </div>
+
+        <div class="step-card">
+          <div class="step-tag voice-machine">Cómo decide</div>
+          <p style="color:var(--text-secondary);font-size:0.95rem;margin:0 0 0.9rem;">El script de vigilancia se ejecuta cada minuto y lee la temperatura de la batería con ioreg. Si llega al tope que hayas puesto, manda pausar la carga a AlDente. Cuando la batería baja dos grados por debajo, la reanuda con el límite de carga que tenías guardado. Ese margen de dos grados evita que la carga empiece y pare cada minuto.</p>
+          <p style="color:var(--text-secondary);font-size:0.95rem;margin:0;">Todo se guarda en tu Mac. Los ajustes están en un archivo de texto en <span class="voice-machine">~/.config/heatprotect.conf</span> y el registro de pausas y reanudaciones en <span class="voice-machine">~/Library/Logs/heatprotect.log</span>.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-tag voice-machine">Lo que conviene saber antes de instalarlo</div>
+          <ul>
+            <li>Para cortar la carga, HeatProtect llama a <span class="voice-machine">AlDente</span>, así que tienes que tenerlo instalado. Los comandos que pausan y reanudan la carga pertenecen a su versión Pro.</li>
+            <li>En Macs Intel con macOS 26 la clave SMC que otros scripts usan para limitar la carga no surte efecto, y las claves de Apple Silicon no existen en esos equipos. Ahí el corte depende de la licencia de AlDente.</li>
+            <li>Lo que más gente usa del menú, la temperatura, la salud y el límite editable, funciona sin tocar nada de pago.</li>
+          </ul>
+        </div>
+
+        <div class="closing-note">
+          <p style="color:var(--text-secondary);font-size:0.95rem;margin:0 0 0.5rem;">HeatProtect es gratuito, se ofrece tal cual y su licencia es MIT. El código está en <a href="https://github.com/DaybyDay-csv/heatprotect" target="_blank" rel="noopener">GitHub</a>, con el instalador y un script para desinstalarlo limpio. Si encuentras un fallo o le falta algo, abre un issue.</p>
+          <span class="hand-note">Si te sirve y quieres una herramienta parecida para tu equipo, escríbenos.</span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo"><img src="/img/brand/loop-symbol.svg" class="logo-ink" width="24" height="24" alt=""><img src="/img/brand/loop-symbol-blue.svg" class="logo-blue" width="24" height="24" alt="">DaybyDay Consulting · Madrid</div>
+          <p class="voice-human" style="font-style:italic;color:var(--text-muted);font-size:0.95rem;margin:0.5rem 0 0;">El crecimiento, día a día.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/lo-que-cubre.html">Lo que cubre</a>
+          <a href="/como-trabajamos.html">Cómo trabajamos</a>
+          <a href="/casos/">Casos</a>
+          <a href="/growth-partner.html">Growth Partner</a>
+          <a href="/blog.html">Blog</a>
+          <a href="/contacto.html">Pedir auditoría</a>
+        </div>
+      </div>
+      <div style="border-top:1px solid var(--border);margin-top:2rem;padding-top:1.5rem;">
+        <p class="footer-legal"><a href="/aviso-legal.html">Aviso legal</a> <a href="/privacidad.html">Política de privacidad</a> <a href="/cookies.html">Política de cookies</a> <a href="/terminos.html">Términos</a></p>
+        <p class="footer-copy">© 2026 DaybyDay Consulting · Madrid</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
