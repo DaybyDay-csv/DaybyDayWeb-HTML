@@ -10,8 +10,8 @@ Location: Madrid, España
 # BRAND
 
 Name: DaybyDay Consulting · Madrid
-Slogan: Growth is a daily craft.
-Tagline: El crecimiento, día a día.
+Slogan: Finding creative solutions for (non-)ordinary problems
+Secondary slogan: Growth is a daily craft.
 
 # CONTACT
 
@@ -20,7 +20,7 @@ Reserva: https://www.daybydayconsulting.com/contacto
 
 # SITE
 
-Last update: 2026/09/15
+Last update: 2026/12/23
 Standards: HTML5, CSS3
 Tone: tuteo directo · cifras concretas · 4–12 palabras por frase
 Stack: Plain HTML, Cloudflare Pages

@@ -15,7 +15,7 @@ Fuente de verdad: `negocio/identidad-marca/CONCEPTO-imagen-de-marca.md` (proyect
 
 ## 3. Logo (assets nuevos — usar SIEMPRE estos)
 - `/img/brand/loop-symbol.svg` (tinta, para light) · `/img/brand/loop-symbol-blue.svg` (azul, para dark nav) — `<img src="..." width="34" height="34" alt="">` junto al wordmark "DaybyDay" (Inter 800, lowercase D mayúscula solo la primera).
-- En el nav: logo + "DaybyDay" + tagline mini opcional "El crecimiento, día a día." en `.voice-human` itálica pequeña (solo home, junto al wordmark).
+- En el nav: logo + "DaybyDay" + tagline mini opcional "Finding creative solutions for (non-)ordinary problems" en `.voice-human` itálica pequeña (solo home, junto al wordmark).
 - Footer: logo + "DaybyDay Consulting · Madrid" + la tagline.
 
 ## 4. Componentes del sistema (clases ya existentes + nuevas)
@@ -28,9 +28,9 @@ Fuente de verdad: `negocio/identidad-marca/CONCEPTO-imagen-de-marca.md` (proyect
 - `.hero-display` — H1 del hero en Inter 800 tamaño display (clamp 2.6rem→4.2rem), tracking -0.02em.
 
 ## 5. Contenido (cambios de copy PERMITIDOS en este rebranding — nada más)
-1. **Hero home**: H1 → `Growth is a daily craft.` (`.hero-display`, en inglés, decisión de Pablo). Debajo, en `.voice-human` itálica: `El crecimiento, día a día.` El sub y lead actuales se quedan (voz de siempre).
-2. Tagline del footer: `El crecimiento, día a día.` (serif itálica).
-3. Meta title de la home puede añadir la tagline: "DaybyDay Consulting — Growth is a daily craft".
+1. **Hero home**: H1 → `Finding creative solutions for (non-)ordinary problems` (`.hero-display`, en inglés, decisión de Pablo). Debajo, en `.voice-human` itálica: `Growth is a daily craft.` (slogan secundario para performance y sistematización). El sub y lead actuales se quedan (voz de siempre).
+2. Tagline del footer: `Finding creative solutions for (non-)ordinary problems` (serif itálica). En páginas de performance y sistematización: `Growth is a daily craft.`.
+3. Meta title de la home puede añadir el slogan: "DaybyDay Consulting — Finding creative solutions for (non-)ordinary problems".
 4. PROHIBIDO: inventar claims, cifras, clientes o promesas nuevas. Los textos existentes solo se re-vesten tipográficamente y reestructuran en secciones numeradas.
 
 ## 6. Layout / actitud

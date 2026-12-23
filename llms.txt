@@ -27,8 +27,8 @@
 
 ## Identidad y marca
 
-- **Slogan (hero de la home, en inglés):** "Growth is a daily craft."
-- **Tagline:** "El crecimiento, día a día." — el resto de la comunicación es en español y de tú.
+- **Slogan (hero de la home, en inglés):** "Finding creative solutions for (non-)ordinary problems"
+- **Slogan secundario (performance y sistematización):** "Growth is a daily craft." — el resto de la comunicación es en español y de tú.
 - **Marca:** DaybyDay Consulting · Madrid. Wordmark: "DaybyDay" (mayúscula solo la primera D).
 - **Fundador y director: Pablo Santirso** — growth partner results-first. Escala con paid media (Meta, Google, LinkedIn, TikTok) con medición en el CRM del cliente, no en el dashboard. LinkedIn: https://es.linkedin.com/in/pablo-santirso-perez
 - **El modelo operativo es un bucle:** piloto low-risk → métrica pactada → escalado — y al escalar saltan los red flags del negocio (tracking roto, emails que no salen, procesos manuales) → se construye lo que falta → se sigue escalando y optimizando.
