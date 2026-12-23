@@ -2571,10 +2571,11 @@ h4.voice-human, h5.voice-human, h6.voice-human { font-weight: 600; }
 .hero-display {
   font-family: var(--font-sans, "Inter", sans-serif);
   font-weight: 800;
-  font-size: clamp(2.9rem, 6.6vw, 5.4rem);
-  line-height: 1.02;
+  font-size: clamp(2.1rem, 3.8vw, 3.5rem);
+  line-height: 1.06;
   letter-spacing: -0.03em;
   margin: 0;
+  text-wrap: balance;
 }
 
 /* Grid hero: copy + arte */

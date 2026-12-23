@@ -68,7 +68,7 @@ Referencias navegadas 2026-09-15: mccann.com (intro tipográfica full-viewport; 
 ## HOME — intro McCann (cambio en index.html)
 - Sección NUEVA al inicio (antes del hero-craft actual), full-viewport (100svh), fondo tinta #14131A (color fijo, no var — es la "portada" tipo McCann, independiente del tema), texto color papel #FAF8F3:
   - "DaybyDay" — Inter 800, tamaño monumental full-width (font-size: clamp(4rem, 14.5vw, 15rem); line-height: .9; letter-spacing: -0.04em; text-align: center; padding-top para centrar verticalmente con flex column justify-center)
-  - Debajo (margin-top ~2rem, centrado): "Growth is a daily craft." — Source Serif 4 itálica 600, clamp(1.6rem, 3.4vw, 3.2rem)
-  - Debajo, mini en mono .55 opacity: "El crecimiento, día a día." + flecha ↓ (indicador de scroll, animación sutil de bajada 2s ease infinite — sin loop si reduced-motion)
+  - Debajo (margin-top ~2rem, centrado): "Finding creative solutions for (non-)ordinary problems" — Source Serif 4 itálica 600, clamp(1.6rem, 3.4vw, 3.2rem)
+  - Debajo, mini en mono .55 opacity: "Growth is a daily craft." + flecha ↓ (indicador de scroll, animación sutil de bajada 2s ease infinite — sin loop si reduced-motion)
   - h1 pasa a ser "DaybyDay" (la marca, como McCann); el eslogan queda como elemento tipográfico grande (p/h2). El hero-craft actual queda COMO SEGUNDA PANTALLA (sub, lead, explainer, arte interactivo — sin cambios).
 - Comportamiento de scroll: normal (no hijack). La intro es static 100svh.
